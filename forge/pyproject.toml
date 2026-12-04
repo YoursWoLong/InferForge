@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forge"
+version = "0.1.0"
+description = "精简版单卡 LLM 推理框架：PagedAttention + continuous batching，支持 Qwen3 / Llama / Qwen2-VL"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "InferForge contributors" }]
+keywords = ["llm", "inference", "paged-attention", "continuous-batching", "cuda"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: C++",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "transformers>=4.51",
+    "safetensors",
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "numpy",
+    "pillow",
+]
+
+[project.urls]
+Repository = "https://github.com/YoursWoLong/InferForge"
+
+[project.optional-dependencies]
+cuda = ["torch"]
+
+[project.scripts]
+forge-serve = "forge.entrypoints.openai_api:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["forge*"]

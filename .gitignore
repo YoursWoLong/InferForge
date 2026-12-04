@@ -1,0 +1,105 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# C/C++
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+out/
+build/
+
+# Logs & temp
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# Models & weights (do not commit)
+models/
+benchmarks/tiny_vl/
+benchmarks/results/
+*.onnx
+*.engine
+*.plan
+*.rknn
+*.om
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+weights/
+models/*.bin
+models/*.onnx
+
+# Large datasets
+data/
+datasets/
+*.tar
+*.tar.gz
+*.zip
+*.7z
+
+# Profiling / dumps
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.npy
+*.npz
+*.cubin
+*.fatbin
+
+# Media / recordings
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Secrets
+*credentials*
+*secret*
+*.pem
+*.key
+
+# Local toolchain paths (only *.example templates are committed)
+**/scripts/env.local.ps1
+**/scripts/env.local.sh
+
+# Local scratch / smoke scripts (never commit)
+forge/_*.py
+forge/_*.json
+forge/_*.txt

@@ -1,0 +1,10 @@
+{
+  "default": "w4a16",
+  "group_size": 128,
+  "rules": [
+    { "match": "*.self_attn.qkv_proj", "method": "w8a16" },
+    { "match": "*.self_attn.o_proj", "method": "w8a16" },
+    { "match": "*.mlp.down_proj", "method": "w8a16" }
+  ],
+  "layer_overrides": {}
+}
